@@ -1,0 +1,2 @@
+ender.session.storage_busy: "Сесијата не може да се спаси додека друга операција е во тек."
+ender.session.storage_incompatible: "Сесиите не можат да го користат избраното складирање."

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Tsy afaka mamonjy ny fitsidihana raha toa ka misy fiantraikany hafa.</text>
+  <text key="ender.session.storage_incompatible">Tsy afaka mampiasa ny fametrahana ny fametrahana.</text>
+</translations>

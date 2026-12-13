@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Die sesie kan nie gered word nie, terwyl &#x27;n ander operasie voortkom.</text>
+  <text key="ender.session.storage_incompatible">Sessieë kan nie die geselekte opslag gebruik nie.</text>
+</translations>

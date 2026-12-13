@@ -1,0 +1,2 @@
+ender.session.storage_busy: "Phiên chạy không thể được cứu trong khi đang tiến hành một ca phẫu thuật khác."
+ender.session.storage_incompatible: "Phiên chạy không thể dùng kho đã chọn."

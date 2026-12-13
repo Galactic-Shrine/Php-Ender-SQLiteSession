@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Ti session ket saan a nagturo iti panagturo iti panagturo iti panagturo.</text>
+  <text key="ender.session.storage_incompatible">Agtawenak idi ket addaan iti selected storage.</text>
+</translations>

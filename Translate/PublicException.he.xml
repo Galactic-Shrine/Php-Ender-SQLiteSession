@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">לא ניתן להציל את הישיבה, בעוד שפעולה נוספת היא התקדמות.</text>
+  <text key="ender.session.storage_incompatible">ישיבות לא יכולות להשתמש באחסון שנבחר.</text>
+</translations>

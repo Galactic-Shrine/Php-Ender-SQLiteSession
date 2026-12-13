@@ -1,0 +1,2 @@
+ender.session.storage_busy: "Az ülés nem menthető meg, amíg egy másik művelet folyamatban van."
+ender.session.storage_incompatible: "Az ülések nem használhatják a kiválasztott tárolót."

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">I-session ayikwazi ukujabulela lapho isiphumo ezingu-operation ayikwazi.</text>
+  <text key="ender.session.storage_incompatible">I-Sessions ayisebenzisa i-Store ye-Selected.</text>
+</translations>

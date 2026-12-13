@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">当另一个操作正在进行时,会话无法保存。</text>
+  <text key="ender.session.storage_incompatible">会话无法使用所选存储。</text>
+</translations>

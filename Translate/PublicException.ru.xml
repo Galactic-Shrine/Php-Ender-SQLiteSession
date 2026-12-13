@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Сеанс не может быть сохранен, пока продолжается другая операция.</text>
+  <text key="ender.session.storage_incompatible">Сеансы не могут использовать выбранное хранилище.</text>
+</translations>

@@ -1,0 +1,2 @@
+ender.session.storage_busy: "Sessionen kan inte sparas medan en annan operation pågår."
+ender.session.storage_incompatible: "Sessioner kan inte använda det valda lagret."

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Աշխատանքը չի կարելի փրկել, քանի որ այլ գործընթացները շարունակվում են:</text>
+  <text key="ender.session.storage_incompatible">Ժամանակն է, որ սենյակները չեն կարող օգտագործել ընտրված սենյակը:</text>
+</translations>

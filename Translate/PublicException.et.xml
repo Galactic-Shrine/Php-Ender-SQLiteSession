@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Seanssi ei saa salvestada, kui on käimas veel üks operatsioon.</text>
+  <text key="ender.session.storage_incompatible">Seansid ei saa kasutada valitud salvestusruumi.</text>
+</translations>

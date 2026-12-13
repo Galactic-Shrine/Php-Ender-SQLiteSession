@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="sd" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.session.storage_busy" xml:space="preserve"><source>The session cannot be saved while another operation is in progress.</source><target>ان کي بچائي نه سگھندا آھن جيستائين ٻيو عمل شروع ٿي چڪو آھي.</target></trans-unit>
+      <trans-unit id="ender.session.storage_incompatible" xml:space="preserve"><source>Sessions cannot use the selected storage.</source><target>توهان انتخاب ڪيو آهي ته ان کي استعمال نه ڪيو ويندو.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

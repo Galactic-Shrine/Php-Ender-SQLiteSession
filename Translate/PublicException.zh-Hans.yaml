@@ -1,0 +1,2 @@
+ender.session.storage_busy: "当另一个操作正在进行时,会话无法保存。"
+ender.session.storage_incompatible: "会话无法使用所选存储。"

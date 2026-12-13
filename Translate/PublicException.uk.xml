@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Заняття не може бути збережена, поки інша операція триває.</text>
+  <text key="ender.session.storage_incompatible">Сесія не може використовувати вибране сховище.</text>
+</translations>

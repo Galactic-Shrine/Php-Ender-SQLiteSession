@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">മറ്റൊരു പ്രവർത്തനം തുടങ്ങുമ്പോൾ സെൻസസ് രക്ഷപ്പെടാൻ കഴിയില്ല.</text>
+  <text key="ender.session.storage_incompatible">തിരഞ്ഞെടുത്ത സംരക്ഷണം ഉപയോഗിക്കാനാവില്ല.</text>
+</translations>

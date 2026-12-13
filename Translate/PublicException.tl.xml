@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Ang sesyon ay hindi maaaring iligtas samantalang nagaganap ang isa pang operasyon.</text>
+  <text key="ender.session.storage_incompatible">Hindi maaaring gamitin ng mga sesyon ang napiling imbakan.</text>
+</translations>

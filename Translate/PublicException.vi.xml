@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Phiên chạy không thể được cứu trong khi đang tiến hành một ca phẫu thuật khác.</text>
+  <text key="ender.session.storage_incompatible">Phiên chạy không thể dùng kho đã chọn.</text>
+</translations>

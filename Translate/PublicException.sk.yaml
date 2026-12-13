@@ -1,0 +1,2 @@
+ender.session.storage_busy: "Relácia nemôže byť uložená, kým prebieha ďalšia operácia."
+ender.session.storage_incompatible: "Sedenia nemôžu použiť vybraný úložný priestor."

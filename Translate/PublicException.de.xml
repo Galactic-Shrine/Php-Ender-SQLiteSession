@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Die Sitzung kann nicht gespeichert werden, während eine andere Operation im Gange ist.</text>
+  <text key="ender.session.storage_incompatible">Sessions können den ausgewählten Speicher nicht verwenden.</text>
+</translations>

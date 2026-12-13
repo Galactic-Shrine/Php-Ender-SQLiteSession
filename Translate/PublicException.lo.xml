@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">ການເຮັດວຽກທີ່ບໍ່ສາມາດໄດ້ຮັບການປະໂຫຍດໃນເວລາທີ່ການເຮັດວຽກທີ່ແຕກຕ່າງກັນໄດ້.</text>
+  <text key="ender.session.storage_incompatible">ສະຫນັບສະຫນູນທີ່ບໍ່ສາມາດນໍາໃຊ້ການຄຸ້ມຄອງທີ່ຕ້ອງການ.</text>
+</translations>

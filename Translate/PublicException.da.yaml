@@ -1,0 +1,2 @@
+ender.session.storage_busy: "Sessionen kan ikke gemmes, mens en anden operation er i gang."
+ender.session.storage_incompatible: "Sessioner kan ikke bruge den valgte opbevaring."

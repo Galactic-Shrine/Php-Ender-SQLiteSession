@@ -1,0 +1,4 @@
+{
+  "ender.session.storage_busy": "Seje ni mogoče shraniti, medtem ko poteka druga operacija.",
+  "ender.session.storage_incompatible": "Seje ne morejo uporabiti izbranega pomnilnika."
+}

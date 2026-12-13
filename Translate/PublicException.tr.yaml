@@ -1,0 +1,2 @@
+ender.session.storage_busy: "Oturum başka bir operasyon ilerleme sırasında kurtarılamaz."
+ender.session.storage_incompatible: "Oturumlar seçilen depolamayı kullanamaz."

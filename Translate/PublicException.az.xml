@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Hesabat bir əməliyyat inkişaf etdirilməsi zaman qeyd oluna bilər.</text>
+  <text key="ender.session.storage_incompatible">Sessiyalar seçilmiş saxlama istifadə edə bilər.</text>
+</translations>

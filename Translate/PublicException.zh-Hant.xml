@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">在另一項操作正在進行中時, 會議無法被儲存。</text>
+  <text key="ender.session.storage_incompatible">會話無法使用所選取的儲存。</text>
+</translations>

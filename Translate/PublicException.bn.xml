@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">বর্তমানে সেশানটি সংরক্ষণ করা যাবে না, কিন্তু একটি পৃথক কর্ম বর্তমানে চলছে।</text>
+  <text key="ender.session.storage_incompatible">নির্বাচিত সেশানটি ব্যবহার করা যাবে না।</text>
+</translations>

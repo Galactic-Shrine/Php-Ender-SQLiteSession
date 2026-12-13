@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">ولا يمكن إنقاذ الدورة في الوقت الذي تجري فيه عملية أخرى.</text>
+  <text key="ender.session.storage_incompatible">ولا يمكن أن تستخدم الجلسات المخزن المختار.</text>
+</translations>

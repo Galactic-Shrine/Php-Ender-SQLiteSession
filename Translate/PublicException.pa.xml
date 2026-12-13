@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">ਸਿਸਟਮ ਨੂੰ ਖੋਜ ਕਰਨ ਲਈ ਯੋਗ ਹੋ ਸਕਦਾ ਹੈ, ਜੋ ਕਿ ਹੋਰ ਕਾਰਵਾਈ ਕਰਨ ਲਈ ਤਿਆਰ ਕੀਤਾ ਗਿਆ ਹੈ.</text>
+  <text key="ender.session.storage_incompatible">ਸਿਸਟਮ ਦੀ ਵਰਤੋਂ ਕਰ ਸਕਦਾ ਹੈ. ਸਿਸਟਮ ਦੀ ਵਰਤੋਂ ਕਰ ਸਕਦਾ ਹੈ.</text>
+</translations>

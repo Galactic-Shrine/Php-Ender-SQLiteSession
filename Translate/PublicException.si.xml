@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">සමුළුවක් බේරගන්න බැහැ තවත් ක් රියාවලිය ක් රියාත්මක වන අතර.</text>
+  <text key="ender.session.storage_incompatible">සමුදුරුවන් තෝරාගත් සැපයුම් භාවිතා නොකරනු ඇත.</text>
+</translations>

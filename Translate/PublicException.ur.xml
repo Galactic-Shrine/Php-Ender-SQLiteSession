@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">سیشن محفوظ نہیں ہو سکتا جبکہ ایک اور آپریشن ترقیاتی ہے۔</text>
+  <text key="ender.session.storage_incompatible">اِس کے لئے ضروری ہے کہ آپ اُن چیزوں کو اِستعمال کریں جو آپ نے اُن سے حاصل کی ہیں ۔</text>
+</translations>

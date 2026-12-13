@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Сеансты башка операция жүрүп жаткан учурда сактап калуу мүмкүн эмес.</text>
+  <text key="ender.session.storage_incompatible">Сеанстар тандалган сактагычты колдоно албайт.</text>
+</translations>

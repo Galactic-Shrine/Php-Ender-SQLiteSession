@@ -1,0 +1,4 @@
+{
+  "ender.session.storage_busy": "Sesiunea nu poate fi salvată în timp ce o altă operațiune este în curs de desfășurare.",
+  "ender.session.storage_incompatible": "Sesiunile nu pot utiliza stocarea selectată."
+}

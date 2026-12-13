@@ -1,0 +1,4 @@
+{
+  "ender.session.storage_busy": "De sessie kan niet opgeslagen worden zolang er een andere bewerking aan de gang is.",
+  "ender.session.storage_incompatible": "Sessies kunnen de geselecteerde opslag niet gebruiken."
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Энэ сеанс нь шинэ үйл явц байгаа үед хадгалах болно.</text>
+  <text key="ender.session.storage_incompatible">Сессийн нь сонголттай дэлгүүр ашиглаж болно.</text>
+</translations>

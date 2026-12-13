@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">सत्र को बचाया नहीं जा सकता जबकि दूसरा ऑपरेशन प्रगति पर है।</text>
+  <text key="ender.session.storage_incompatible">सत्र चयनित भंडारण का उपयोग नहीं कर सकता है।</text>
+</translations>

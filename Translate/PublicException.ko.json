@@ -1,0 +1,4 @@
+{
+  "ender.session.storage_busy": "세션은 다른 작업이 진행 중에 저장될 수 없습니다.",
+  "ender.session.storage_incompatible": "세션은 선택한 저장을 사용할 수 없습니다."
+}

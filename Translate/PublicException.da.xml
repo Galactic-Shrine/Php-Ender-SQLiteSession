@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Sessionen kan ikke gemmes, mens en anden operation er i gang.</text>
+  <text key="ender.session.storage_incompatible">Sessioner kan ikke bruge den valgte opbevaring.</text>
+</translations>

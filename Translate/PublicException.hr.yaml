@@ -1,0 +1,2 @@
+ender.session.storage_busy: "Sjednica se ne može sačuvati dok se nastavlja druga operacija."
+ender.session.storage_incompatible: "Sjednice ne mogu koristiti odabrano skladištenje."

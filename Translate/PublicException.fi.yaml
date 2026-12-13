@@ -1,0 +1,2 @@
+ender.session.storage_busy: "Istuntoa ei voi tallentaa, kun toinen operaatio on käynnissä."
+ender.session.storage_incompatible: "Istunnot eivät voi käyttää valittua tallennusta."

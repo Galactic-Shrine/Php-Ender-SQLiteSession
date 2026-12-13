@@ -1,0 +1,2 @@
+ender.session.storage_busy: "La sessió no es pot desar mentre una altra operació està en curs."
+ender.session.storage_incompatible: "Les sessions no poden usar l' emmagatzematge seleccionat."

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">The session can&#x27;t be sauri a lokacin da wani mai aiki ne a kan.</text>
+  <text key="ender.session.storage_incompatible">Sessions ne ka iya amfani da kayan aiki.</text>
+</translations>

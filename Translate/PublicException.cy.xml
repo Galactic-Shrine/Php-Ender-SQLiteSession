@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Mae&#x27;r session yn cael ei safonu i&#x27;r ffatri eraill yn cael ei ffatri.</text>
+  <text key="ender.session.storage_incompatible">Sessions yn cael ei ddefnyddio&#x27;r cwsmeriaid yn cael ei ddefnyddio.</text>
+</translations>

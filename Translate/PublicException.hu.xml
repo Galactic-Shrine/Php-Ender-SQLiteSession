@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Az ülés nem menthető meg, amíg egy másik művelet folyamatban van.</text>
+  <text key="ender.session.storage_incompatible">Az ülések nem használhatják a kiválasztott tárolót.</text>
+</translations>

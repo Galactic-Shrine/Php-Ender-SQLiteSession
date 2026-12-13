@@ -1,0 +1,4 @@
+{
+  "ender.session.storage_busy": "Sesi ini tidak dapat disimpan ketika operasi lain sedang berlangsung.",
+  "ender.session.storage_incompatible": "Sesi tidak dapat menggunakan penyimpanan yang dipilih."
+}

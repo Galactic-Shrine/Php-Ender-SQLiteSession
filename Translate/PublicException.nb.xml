@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Sesjonen kan ikke lagres mens en annen operasjon er i gang.</text>
+  <text key="ender.session.storage_incompatible">Økter kan ikke bruke den valgte lagringen.</text>
+</translations>

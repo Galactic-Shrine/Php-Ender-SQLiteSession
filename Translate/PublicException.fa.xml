@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">جلسه را نمی توان نجات داد در حالی که عملیات دیگری در حال پیشرفت است.</text>
+  <text key="ender.session.storage_incompatible">جلسات نمی توانند از ذخیره سازی انتخاب شده استفاده کنند.</text>
+</translations>

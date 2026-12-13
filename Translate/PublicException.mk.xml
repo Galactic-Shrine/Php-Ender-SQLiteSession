@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Сесијата не може да се спаси додека друга операција е во тек.</text>
+  <text key="ender.session.storage_incompatible">Сесиите не можат да го користат избраното складирање.</text>
+</translations>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Sessionin er ekki hægt að bjarga meðan annað starfsemi er á leiðinni.</text>
+  <text key="ender.session.storage_incompatible">Sessionar geta ekki notað valið lagring.</text>
+</translations>

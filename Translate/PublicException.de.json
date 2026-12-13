@@ -1,0 +1,4 @@
+{
+  "ender.session.storage_busy": "Die Sitzung kann nicht gespeichert werden, während eine andere Operation im Gange ist.",
+  "ender.session.storage_incompatible": "Sessions können den ausgewählten Speicher nicht verwenden."
+}

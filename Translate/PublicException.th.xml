@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">ไม่สามารถบันทึกวาระการใช้งานได้ ขณะที่ปฏิบัติการอื่นกําลังดําเนินการอยู่</text>
+  <text key="ender.session.storage_incompatible">ไม่สามารถใช้วาระการใช้งานต่าง ๆ ที่เลือกไว้ได้</text>
+</translations>

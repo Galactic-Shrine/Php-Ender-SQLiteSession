@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Relácia nemôže byť uložená, kým prebieha ďalšia operácia.</text>
+  <text key="ender.session.storage_incompatible">Sedenia nemôžu použiť vybraný úložný priestor.</text>
+</translations>

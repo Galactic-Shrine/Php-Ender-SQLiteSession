@@ -1,0 +1,4 @@
+{
+  "ender.session.storage_busy": "Seanso negalima išsaugoti, kol vyksta kita operacija.",
+  "ender.session.storage_incompatible": "Sesijos negali naudoti pasirinktos saugyklos."
+}

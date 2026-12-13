@@ -1,0 +1,2 @@
+ender.session.storage_busy: "Sezení nemůže být uloženo, když probíhá další operace."
+ender.session.storage_incompatible: "Sessions nemohou použít vybrané úložiště."

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace GalacticShrine\Ender\Bridge\SQLiteSession;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Ender\Session\Exception\SessionConflictException;
 use GalacticShrine\Ender\Session\SessionRecord;
 use GalacticShrine\Ender\Session\Storage\VersionedSessionStorageInterface;
@@ -18,7 +19,10 @@ final class SqliteSessionStorage implements VersionedSessionStorageInterface
     public function __construct(private readonly PDO $Database)
     {
         if ($Database->getAttribute(PDO::ATTR_DRIVER_NAME) !== 'sqlite') {
-            throw new \InvalidArgumentException('SQLite PDO connection required.');
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('SQLite PDO connection required.'),
+                'ender.session.storage_incompatible',
+            );
         }
         $Database->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
         $Database->exec('PRAGMA busy_timeout = 5000');
@@ -39,9 +43,17 @@ final class SqliteSessionStorage implements VersionedSessionStorageInterface
         $Statement->closeCursor();
         if ($Row === false) { return null; }
         try { $Values = json_decode($Row['data'], true, 32, JSON_THROW_ON_ERROR); }
-        catch (JsonException $Error) { throw new RuntimeException('Corrupted stored session.', 0, $Error); }
+        catch (JsonException $Error) {
+            throw ExceptionMessages::Attach(
+                new RuntimeException('Corrupted stored session.', 0, $Error),
+                'ender.session.stored_record_invalid',
+            );
+        }
         if (!is_array($Values) || (array_is_list($Values) && $Values !== [])) {
-            throw new RuntimeException('Invalid persisted session values.');
+            throw ExceptionMessages::Attach(
+                new RuntimeException('Invalid persisted session values.'),
+                'ender.session.stored_record_invalid',
+            );
         }
         return new SessionRecord($Id, $Values, (int) $Row['expires_at'], (int) $Row['revision']);
     }
@@ -60,10 +72,16 @@ final class SqliteSessionStorage implements VersionedSessionStorageInterface
     public function WriteIfUnchanged(SessionRecord $Record, ?int $ExpectedRevision): int
     {
         if ($ExpectedRevision !== null && $ExpectedRevision < 1) {
-            throw new \InvalidArgumentException('Expected revision must be positive.');
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Expected revision must be positive.'),
+                'ender.session.expected_revision_invalid',
+            );
         }
         if ($this->Database->inTransaction()) {
-            throw new \LogicException('Session storage manages its own SQLite transactions.');
+            throw ExceptionMessages::Attach(
+                new \LogicException('Session storage manages its own SQLite transactions.'),
+                'ender.session.storage_busy',
+            );
         }
         $Encoded = $this->Encode($Record->Values);
         $this->Database->exec('BEGIN IMMEDIATE');
@@ -112,6 +130,11 @@ final class SqliteSessionStorage implements VersionedSessionStorageInterface
     private function Encode(array $Values): string
     {
         try { return json_encode($Values, JSON_THROW_ON_ERROR | JSON_UNESCAPED_UNICODE, 32); }
-        catch (JsonException $Error) { throw new RuntimeException('Invalid session data.', 0, $Error); }
+        catch (JsonException $Error) {
+            throw ExceptionMessages::Attach(
+                new RuntimeException('Invalid session data.', 0, $Error),
+                'ender.session.data_invalid',
+            );
+        }
     }
 }

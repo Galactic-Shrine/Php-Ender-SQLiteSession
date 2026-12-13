@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">別の操作が進んでいる間、セッションは保存できません。</text>
+  <text key="ender.session.storage_incompatible">セッションは、選択したストレージを使用することはできません。</text>
+</translations>

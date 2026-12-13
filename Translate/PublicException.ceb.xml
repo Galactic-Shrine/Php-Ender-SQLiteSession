@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.storage_busy">Ang session mao ang wala sa pag-usap ug ang usa ka operations mao ang pag-usap.</text>
+  <text key="ender.session.storage_incompatible">Ang mga session wala mag-usup sa selected storage.</text>
+</translations>
